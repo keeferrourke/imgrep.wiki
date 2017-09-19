@@ -1,5 +1,6 @@
 # FAQ
 > What is this?
+
 `imgrep` is a grep for images that leverages Tesseract OCR to search for text snippets within images.
 
 > This doesn't work!! >:(
